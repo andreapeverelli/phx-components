@@ -360,6 +360,7 @@ final class FilledButton {
             justify-content: center;
             align-items: center;
             min-width: 0;
+            max-width: 256px;
             min-height: 48px;
         }
         CSS;
